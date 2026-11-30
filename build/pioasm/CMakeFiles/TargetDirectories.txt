@@ -1,0 +1,7 @@
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm/CMakeFiles/pioasm.dir
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm/CMakeFiles/edit_cache.dir
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm/CMakeFiles/rebuild_cache.dir
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm/CMakeFiles/list_install_components.dir
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm/CMakeFiles/install.dir
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm/CMakeFiles/install/local.dir
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm/CMakeFiles/install/strip.dir

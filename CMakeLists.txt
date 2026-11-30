@@ -18,7 +18,8 @@ endif()
 if(DEFINED ENV{FREERTOS_KERNEL_PATH})
     set(FREERTOS_KERNEL_PATH $ENV{FREERTOS_KERNEL_PATH})
 else()
-    set(FREERTOS_KERNEL_PATH lib/freertos)
+    #set(FREERTOS_KERNEL_PATH lib/freertos)
+    set(FREERTOS_KERNEL_PATH "${CMAKE_CURRENT_LIST_DIR}/lib/freertos")
 endif()
 message("FreeRTOS path: ${FREERTOS_KERNEL_PATH}")
 
@@ -34,10 +35,10 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(PICO_BOARD pico_w CACHE STRING "Board type")
 
 # This imports the Pico SDK (must be included before the project)
-include(${PICO_SDK_PATH}/pico_sdk_init.cmake)
+include(lib/pico-sdk/pico_sdk_init.cmake)
 
 # This imports the library configuration for FreeRTOS
-include(${FREERTOS_KERNEL_PATH}/portable/ThirdParty/GCC/RP2040/FreeRTOS_Kernel_import.cmake)
+include(lib/freertos/portable/ThirdParty/GCC/RP2040/FreeRTOS_Kernel_import.cmake)
 
 # This defines your project name, you can name it anything you want.
 project(lab11 C CXX ASM)

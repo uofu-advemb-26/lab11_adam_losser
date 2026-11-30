@@ -1,0 +1,24 @@
+server/CMakeFiles/lab11_server.dir/__/lib/pico-sdk/lib/btstack/src/btstack_memory_pool.c.o: \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/lib/pico-sdk/lib/btstack/src/btstack_memory_pool.c \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/lib/pico-sdk/lib/btstack/src/btstack_memory_pool.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/include/stddef.h \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/lib/pico-sdk/lib/btstack/src/btstack_debug.h \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/include/btstack_config.h \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/lib/pico-sdk/lib/btstack/src/btstack_defines.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/include/stdint.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdint.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_default_types.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/features.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/_newlib_version.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_intsup.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/lib/pico-sdk/lib/btstack/src/btstack_linked_list.h \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/lib/pico-sdk/lib/btstack/src/btstack_bool.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/include/stdbool.h \
+ /Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/lib/pico-sdk/lib/btstack/src/hci_dump.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/include/stdarg.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/assert.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/_ansi.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/newlib.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/config.h \
+ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/ieeefp.h

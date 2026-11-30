@@ -1,0 +1,5 @@
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm-install/pioasm/pioasm
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm-install/pioasm/pioasmTargets.cmake
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm-install/pioasm/pioasmConfig.cmake
+/Users/adam/Desktop/adv_embedded/lab11/lab11_adam_losser/build/pioasm-install/pioasm/pioasmConfigVersion.cmake
